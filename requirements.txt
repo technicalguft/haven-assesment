@@ -1,1 +1,4 @@
 pytest>=8.0
+# Official MCP Python SDK. The server and tests use the 2.x API (mcp.server.mcpserver.MCPServer,
+# mcp.Client). Tested: 2.0.0 and 2.0.1 fail the stdio tests; 2.1.0 and 2.3.0 pass.
+mcp>=2.1,<3
