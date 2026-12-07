@@ -108,4 +108,4 @@ assignment's checks assume these are unchanged. Do B0 by changing `k8s/` only.
 
 ## Recording
 
-Recording link: **TODO — paste the recording URL here**
+Recording link: https://drive.google.com/file/d/1sn3aR0njmDX-gmiYMFlz5arJDaauoXRi/view?usp=sharing
